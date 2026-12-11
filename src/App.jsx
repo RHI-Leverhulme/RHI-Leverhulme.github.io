@@ -260,7 +260,7 @@ function Home() {
           <div>
             <h2>Your PhD. A new field. A shared future.</h2>
             <p>
-              First-cohort studentships: applications close on 16 December 2026, with interviews in early January 2027.
+              First-cohort studentships: the application deadline has been extended to 31 January 2027, with shortlisting in mid-February 2027.
             </p>
           </div>
           <Link to="/projects">
@@ -667,8 +667,8 @@ function Masters() {
           approved terms before applying.
         </p>
         <div className="notice">
-          <strong>Applications close on 16 December 2026.</strong>
-          <p>Round 1 interviews take place in early January 2027. Master's courses and official application links will be published once approved.</p>
+          <strong>Applications close on 31 January 2027 (extended).</strong>
+          <p>Round 1 shortlisting takes place in mid-February 2027. Master's courses and official application links will be published once approved.</p>
         </div>
         <div className="hero-actions">
           <Action to="/eligibility">Check Masters+ eligibility</Action>
@@ -1043,7 +1043,7 @@ function Projects() {
           <strong>First-cohort recruitment</strong>
           <p>
             There are {projects.length} approved research proposals for the
-            first cohort. Applications close on 16 December 2026.
+            first cohort. Applications close on 31 January 2027 (extended).
           </p>
         </div>
         <div className="filters">
@@ -1157,7 +1157,7 @@ function Projects() {
                   </div>
                   <div>
                     <dt>Application deadline</dt>
-                    <dd>16 December 2026</dd>
+                    <dd>31 January 2027 (extended)</dd>
                   </div>
                   <div>
                     <dt>Funding and eligibility</dt>
@@ -1213,7 +1213,7 @@ function Opportunity() {
           <div><dt>Based at</dt><dd>{project.hostUniversity}</dd></div>
           <div><dt>Research theme</dt><dd>{project.theme}</dd></div>
           <div><dt>Keywords</dt><dd>{project.keywords.join("; ")}</dd></div>
-          <div><dt>Application deadline</dt><dd>16 December 2026 (round 1 interviews in early January 2027)</dd></div>
+          <div><dt>Application deadline</dt><dd>31 January 2027 (extended; round 1 shortlisting in mid-February 2027)</dd></div>
           <div><dt>Funding and eligibility</dt><dd><Link className="inline-link" to="/eligibility">Check if you are eligible</Link></dd></div>
         </dl>
         <h2>Research proposal</h2>
@@ -1230,7 +1230,7 @@ function Opportunity() {
         <h2>Apply for this opportunity</h2>
         <div className="notice">
           <strong>Apply by email.</strong>
-          <p>Follow the How to Apply guidance and quote the reference "{project.reference}" and the title "{project.title}" in your email. Applications close on 16 December 2026, with round 1 interviews in early January 2027. Selection criteria for this opportunity will appear here once confirmed.</p>
+          <p>Follow the How to Apply guidance and quote the reference "{project.reference}" and the title "{project.title}" in your email. Applications close on 31 January 2027 (extended), with round 1 shortlisting in mid-February 2027. Selection criteria for this opportunity will appear here once confirmed.</p>
           <p>Please do not contact the lead supervisor directly. If you would like to apply or have questions about this opportunity, contact the Programme Director, <SupervisorLink name="Professor Yashar Moshfeghi" />, or the Deputy Director, <SupervisorLink name="Professor Simon Hanslmayr" />, via the <Link className="inline-link" to="/contact">contact page</Link>.</p>
         </div>
         <div className="hero-actions">
@@ -1407,7 +1407,7 @@ function Eligibility() {
               items={[
                 "Choose your route: four-year PhD, Masters+, or either.",
                 "Choose a project or research theme.",
-                "Email your application by 16 December 2026, stating your route and, for Masters+, the criteria you meet with evidence.",
+                "Email your application by 31 January 2027, stating your route and, for Masters+, the criteria you meet with evidence.",
               ]}
             />
             <div className="hero-actions">
@@ -1482,8 +1482,8 @@ function Apply() {
             <div className="notice">
               <strong>Key dates: Cohort 1, round 1</strong>
               <p>
-                Applications close on 16 December 2026. Shortlisted applicants
-                will be invited to interview in early January 2027. Stipend, fee
+                The application deadline has been extended to 31 January 2027.
+                Shortlisting will take place in mid-February 2027. Stipend, fee
                 coverage, and the formal host-university application process will
                 be confirmed here.
               </p>

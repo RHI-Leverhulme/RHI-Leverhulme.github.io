@@ -31,7 +31,7 @@ Page content is in `src/App.jsx`; proposal data is in `src/data/proposals.json`.
 
 Refer to the programme's students as "Leverhulme PhD Students" (not "doctoral researchers" or "students"); "studentships" still describes the funded positions.
 
-Cohort 1, round 1 dates (applications close 16 December 2026; interviews early January 2027) appear on the Home, How to Apply, PhD Proposals, opportunity, and Masters+ pages. Update all of them together when dates change.
+Cohort 1, round 1 dates (applications close 31 January 2027, extended from 16 December 2026; shortlisting mid-February 2027) appear on the Home, How to Apply, PhD Proposals, opportunity, and Masters+ pages. Update all of them together when dates change.
 
 ## Before publication
 
